@@ -1,0 +1,36 @@
+DREAMZ BEAUTY PARLOUR — SEO-READY DEPLOYMENT
+
+This package preserves the latest mobile-fixed website and adds basic technical SEO files.
+
+WHAT WAS ADDED
+- Search-focused page title and meta description for Kannadiparamba / Kannur services.
+- Canonical URL, social sharing metadata and index/follow directive.
+- BeautySalon structured data with the supplied public business name, phone and address.
+- robots.txt and sitemap.xml.
+- Natural, visible wording identifying Dreamz as a beauty parlour in Kannadiparamba.
+
+DEPLOY
+1. Extract the ZIP.
+2. Upload the complete dreamz-beauty-site folder to the existing Netlify site.
+3. Confirm these URLs load after deployment:
+   https://dreamzbeautyparlour.netlify.app/robots.txt
+   https://dreamzbeautyparlour.netlify.app/sitemap.xml
+
+FREE GOOGLE SETUP
+1. Open https://search.google.com/search-console/ and sign in with a Google account.
+2. Add a URL-prefix property: https://dreamzbeautyparlour.netlify.app/
+3. Complete Google's ownership verification. For the HTML file method, download Google's verification HTML file, place it in the root of the dreamz-beauty-site folder (beside index.html), redeploy, then click Verify. Alternatively use the HTML-tag method and insert the exact verification meta tag Google gives you in index.html's <head>, redeploy, then click Verify.
+4. In Search Console, open URL Inspection, enter https://dreamzbeautyparlour.netlify.app/ and choose Request indexing.
+5. Open Sitemaps and submit: sitemap.xml
+6. Revisit Search Console over the following weeks to track indexing, queries, clicks and issues.
+
+LOCAL VISIBILITY CHECKLIST
+- Claim/verify the existing Google Business Profile for Dreamz Herbal Beauty Parlour.
+- Keep the business name, phone, address and hours consistent with the website and Instagram.
+- Choose the most accurate primary category (Beauty salon) and add only services actually offered.
+- Add genuine, current salon and work photos to the Business Profile.
+- Ask real customers for honest reviews after appointments and reply to reviews. Never buy or fabricate reviews.
+- Share the website link from Instagram bio, WhatsApp Business profile and genuine local business/community pages.
+
+IMPORTANT
+Technical SEO helps Google understand and discover the website; it cannot guarantee first place. Google's local results depend mainly on relevance, distance and prominence. Search Console indexing requests and sitemaps are hints, not ranking guarantees. The URL remains the free Netlify subdomain.
